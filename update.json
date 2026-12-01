@@ -1,11 +1,12 @@
 {
   "apps": {
     "de.flimmer.tv": {
-      "versionCode": 55,
-      "versionName": "2.8.0",
-      "size": 9568319,
-      "sha256": "17eb2c25fa8f72d92d2e3a96129fe53aa4df926feaaa04e1fb738c36c7dc4e2d",
-      "url": "https://github.com/paxifixi/flimmer-updates/releases/download/app-v2.8.0/Flimmer-2.8.0.apk"
+      "versionCode": 56,
+      "versionName": "2.9.0",
+      "size": 9568315,
+      "sha256": "d88a2572a8f28a2789cd5c79372ad7666e5853660df037909540d97befa79ed9",
+      "url": "https://raw.githubusercontent.com/paxifixi/flimmer-updates/main/releases/Flimmer-2.9.0.apk",
+      "notes": "Neon-Design, Berührungssperre im Player, EPG-Programm-Panel, Favoriten-Filter & Suche in der Senderliste, Vorherige Folge & Intro-Skip (+85 s)"
     }
   }
 }
