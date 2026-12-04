@@ -1,12 +1,12 @@
 {
   "apps": {
     "de.flimmer.tv": {
-      "versionCode": 56,
-      "versionName": "2.9.0",
-      "size": 9568315,
-      "sha256": "d88a2572a8f28a2789cd5c79372ad7666e5853660df037909540d97befa79ed9",
-      "url": "https://raw.githubusercontent.com/paxifixi/flimmer-updates/main/releases/Flimmer-2.9.0.apk",
-      "notes": "Neon-Design, Berührungssperre im Player, EPG-Programm-Panel, Favoriten-Filter & Suche in der Senderliste, Vorherige Folge & Intro-Skip (+85 s)"
+      "versionCode": 57,
+      "versionName": "2.9.1",
+      "size": 9601083,
+      "sha256": "43c8a14bc6bdb1484e03ae5df4c6214b8c4b87840139672354db266393aa467f",
+      "url": "https://raw.githubusercontent.com/paxifixi/flimmer-updates/main/releases/Flimmer-2.9.1.apk",
+      "notes": "Vaul-Wisch-Blätter mit Tiefenwirkung, richtungsgeführte Übergänge & Parallax (iOS & Neon), Neon Border-Beam & dynamisches Dock, Poster-Morphing, Auto-Animate-Listen & animierte Player-Panels"
     }
   }
 }
