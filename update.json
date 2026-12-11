@@ -1,12 +1,12 @@
 {
   "apps": {
     "de.flimmer.tv": {
-      "versionCode": 57,
-      "versionName": "2.9.1",
+      "versionCode": 61,
+      "versionName": "2.9.4",
       "size": 9601083,
-      "sha256": "43c8a14bc6bdb1484e03ae5df4c6214b8c4b87840139672354db266393aa467f",
-      "url": "https://raw.githubusercontent.com/paxifixi/flimmer-updates/main/releases/Flimmer-2.9.1.apk",
-      "notes": "Vaul-Wisch-Blätter mit Tiefenwirkung, richtungsgeführte Übergänge & Parallax (iOS & Neon), Neon Border-Beam & dynamisches Dock, Poster-Morphing, Auto-Animate-Listen & animierte Player-Panels"
+      "sha256": "f978819b489b1975f4c5ca7d417d249e7a3487ed1b3d91824f059553c6a722b6",
+      "url": "https://raw.githubusercontent.com/paxifixi/flimmer-updates/main/releases/Flimmer-2.9.4.apk",
+      "notes": "Heimserver-Update-Server (:8085) als Primärquelle mit GitHub-Fallback + Flimmer-Hub-Sync (:8086) für Weiterschauen, Favoriten & Master-Vorlage"
     }
   }
 }
